@@ -163,11 +163,11 @@ export default function TermsAndConditionsPage() {
                 seraplace@gmail.com
               </a>
               <a
-                href="tel:01310520842"
+                href="tel:01895666047"
                 className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors font-medium"
               >
                 <Phone className="w-4 h-4 text-primary" />
-                01310520842
+                01895666047
               </a>
             </div>
           </div>

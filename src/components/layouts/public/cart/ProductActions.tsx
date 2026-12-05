@@ -145,7 +145,7 @@ Price: ৳${product.specialPrice || product.price}`;
   };
 
   const handleCallOrder = () => {
-    window.location.href = 'tel:+8801310520842';
+    window.location.href = 'tel:+8801895666047';
   };
 
   return (

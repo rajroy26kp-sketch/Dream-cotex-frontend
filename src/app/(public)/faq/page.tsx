@@ -46,7 +46,7 @@ const faqs: FAQItem[] = [
     id: 6,
     question: 'How can I contact customer support?',
     answer:
-      'You can contact our customer support team by emailing us at seraplace@gmail.com or by calling us at 01310520842. We are available from 9:00 AM to 10:00 PM every day.',
+      'You can contact our customer support team by emailing us at seraplace@gmail.com or by calling us at 01895666047. We are available from 9:00 AM to 10:00 PM every day.',
   },
   {
     id: 7,
@@ -70,7 +70,7 @@ const faqs: FAQItem[] = [
     id: 10,
     question: 'Can I cancel or modify my order after placing it?',
     answer:
-      'Once an order is placed, it moves quickly to processing. If you need to cancel or modify your order, please call our support team immediately at 01310520842 before shipment.',
+      'Once an order is placed, it moves quickly to processing. If you need to cancel or modify your order, please call our support team immediately at 01895666047 before shipment.',
   },
 ];
 
@@ -160,11 +160,11 @@ export default function FAQPage() {
           </p>
           <div className="flex flex-wrap gap-6 pt-2 text-sm font-semibold">
             <a
-              href="tel:01310520842"
+              href="tel:01895666047"
               className="inline-flex items-center gap-2 text-foreground hover:text-primary transition-colors"
             >
               <Phone className="w-4 h-4 text-primary" />
-              01310520842
+              01895666047
             </a>
             <a
               href="mailto:seraplace@gmail.com"

@@ -30,10 +30,10 @@ export default function ContactPage() {
               <span>Direct Call</span>
             </div>
             <a
-              href="tel:01310520842"
+              href="tel:01895666047"
               className="text-2xl md:text-3xl font-extrabold text-foreground hover:text-primary transition-colors block"
             >
-              01310520842
+              01895666047
             </a>
             <p className="text-sm text-muted-foreground">
               Available 9:00 AM – 10:00 PM for instant assistance.

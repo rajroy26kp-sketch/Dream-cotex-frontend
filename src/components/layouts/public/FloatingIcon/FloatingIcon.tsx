@@ -12,7 +12,7 @@ const FloatingIcon = () => {
 
   const handleWhatsAppClick = () => {
     // Replace with your WhatsApp number
-    const phoneNumber = '+8801310520842';
+    const phoneNumber = '+8801895666047';
     const message = 'Hello! I need help with my order.';
     window.open(
       `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`,
