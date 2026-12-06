@@ -131,7 +131,7 @@ const ProductActions = ({ productId, product }: Props) => {
   };
 
   const handleWhatsAppOrder = () => {
-    const phone = '8801903354883';
+    const phone = '8801895666047';
 
     const message = `আসসালামু আলাইকুম, আমি এই প্রোডাক্টটি অর্ডার করতে চাই।
 
